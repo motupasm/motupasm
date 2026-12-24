@@ -44,14 +44,29 @@ I'm particularly interested in how software systems can be designed, built and s
 
 ## Technical Skills
 
-| Area | Technologies |
-|---|---|
-| **Languages** | Python, Java, JavaScript, TypeScript, Bash |
-| **Backend** | Django, Django REST Framework, Spring Boot, Spring Security |
-| **Security** | JWT, OAuth2, BCrypt, RBAC, request throttling, access control |
-| **Frontend** | React, HTML, CSS |
-| **Databases** | PostgreSQL, MySQL, SQLite |
-| **Tools** | Git, GitHub, Linux, Maven, Postman, Swagger/OpenAPI |
+**Languages**
+
+Python · Java · JavaScript · TypeScript · Bash
+
+**Backend Development**
+
+Django · Django REST Framework · Spring Boot · Spring Security
+
+**Security**
+
+JWT · OAuth2 · BCrypt · Role-Based Access Control (RBAC) · Request Throttling · Access Control
+
+**Frontend Development**
+
+React · HTML · CSS
+
+**Databases**
+
+PostgreSQL · MySQL · SQLite
+
+**Tools & Platforms**
+
+Git · GitHub · Linux · Maven · Postman · Swagger/OpenAPI
 
 ## Security Practice
 
