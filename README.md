@@ -28,6 +28,22 @@ I'm interested in understanding how vulnerabilities arise, how systems can be se
 
 ## `$ projects --featured`
 
+### 🛡️ [MineSafe](https://github.com/motupasm/mine-safe)
+
+`React` `Django REST Framework` `PostgreSQL` `3D Visualisation`
+
+- Developed a mining safety monitoring platform for underground gas readings.
+- Implemented hazard detection and automated alerts for unsafe conditions.
+- Integrated 3D visualisation of underground mining environments.
+
+### 🌿 [Living Lowveld — Personal Portfolio](https://survivemotupa.vercel.app/)
+
+`React` `TypeScript` `Three.js` `React Three Fiber`
+
+- Designed an immersive 3D portfolio inspired by the landscapes of the Lowveld.
+- Built an interactive environment that connects personal information, technical skills and featured projects.
+- Explored real-time 3D rendering, environmental effects and responsive interactions.
+
 ### 🎟️ [Event Ticketing API](https://github.com/motupasm/ticketing-api)
 
 `Java 21` `Spring Boot` `Spring Security` `MySQL`
@@ -43,14 +59,6 @@ I'm interested in understanding how vulnerabilities arise, how systems can be se
 - Implemented PIN-based student authentication with failed-attempt lockout protection.
 - Added per-IP request throttling to control excessive lookup requests.
 - Deployed with PostgreSQL and documented API endpoints using Swagger/OpenAPI.
-
-### 🛡️ [MineSafe](https://github.com/motupasm/mine-safe)
-
-`React` `Django REST Framework` `PostgreSQL` `3D Visualisation`
-
-- Developed a mining safety monitoring platform for underground gas readings.
-- Implemented hazard detection and automated alerts for unsafe conditions.
-- Integrated 3D visualisation of underground mining environments.
 
 ### 🌱 [BrightPath](https://github.com/motupasm/Aftercare-Management-System-Backend)
 
