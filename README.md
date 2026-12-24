@@ -1,10 +1,20 @@
 # Survive Motupa
 
-\<h1 align="center">Survive Motupa\</h1>
+<h1 align="center">Survive Motupa</h1>
 
-\<h3 align="center">Aspiring Security Engineer · Backend Developer\</h3>
+<h3 align="center">Aspiring Security Engineer · Backend Developer</h3>
 
-\<p align="center">   \<a href="[https://survivemotupa.vercel.app/](https://survivemotupa.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=10B981](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge\&logo=vercel\&logoColor=10B981)" alt="Portfolio" />   \</a>   \<a href="[https://linkedin.com/in/survive-motupa](https://linkedin.com/in/survive-motupa)">     \<img src="[https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" alt="LinkedIn" />   \</a>   \<a href="mailto\:motupams\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-111827?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" alt="Email" />   \</a> \</p>
+<p align="center">
+  <a href="https://survivemotupa.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&amp;logo=vercel&amp;logoColor=10B981" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/survive-motupa">
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&amp;logo=linkedin&amp;logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+  <a href="mailto:motupams@gmail.com">
+    <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&amp;logo=gmail&amp;logoColor=EA4335" alt="Email" />
+  </a>
+</p>
 
 ---
 
@@ -56,23 +66,32 @@ I'm interested in understanding how vulnerabilities arise, how systems can be se
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,ts,bash](https://skillicons.dev/icons?i=python,java,js,ts,bash)" alt="Python, Java, JavaScript, TypeScript and Bash" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,bash" alt="Python, Java, JavaScript, TypeScript and Bash" />
+</p>
 
 **Backend & Frontend**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=django,spring,react,html,css](https://skillicons.dev/icons?i=django,spring,react,html,css)" alt="Django, Spring, React, HTML and CSS" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=django,spring,react,html,css" alt="Django, Spring, React, HTML and CSS" />
+</p>
 
 **Databases & Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,linux,maven,postman](https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,linux,maven,postman)" alt="PostgreSQL, MySQL, SQLite, Git, GitHub, Linux, Maven and Postman" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,linux,maven,postman" alt="PostgreSQL, MySQL, SQLite, Git, GitHub, Linux, Maven and Postman" />
+</p>
 
 **Security Concepts**
 
-\<p>   \<img src="[https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=10B981](https://img.shields.io/badge/JWT-111827?style=flat-square\&logo=jsonwebtokens\&logoColor=10B981)" alt="JWT" />   \<img src="[https://img.shields.io/badge/OAuth2-111827?style=flat-square&color=10B981](https://img.shields.io/badge/OAuth2-111827?style=flat-square\&color=10B981)" alt="OAuth2" />   \<img src="[https://img.shields.io/badge/RBAC-111827?style=flat-square&color=10B981](https://img.shields.io/badge/RBAC-111827?style=flat-square\&color=10B981)" alt="Role-Based Access Control" />   \<img src="[https://img.shields.io/badge/BCrypt-111827?style=flat-square&color=10B981](https://img.shields.io/badge/BCrypt-111827?style=flat-square\&color=10B981)" alt="BCrypt" />   \<img src="[https://img.shields.io/badge/Rate_Limiting-111827?style=flat-square&color=10B981](https://img.shields.io/badge/Rate_Limiting-111827?style=flat-square\&color=10B981)" alt="Rate Limiting" />   \<img src="[https://img.shields.io/badge/Concurrency_Control-111827?style=flat-square&color=10B981](https://img.shields.io/badge/Concurrency_Control-111827?style=flat-square\&color=10B981)" alt="Concurrency Control" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/JWT-111827?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=10B981" alt="JWT" />
+  <img src="https://img.shields.io/badge/OAuth2-111827?style=flat-square&amp;color=10B981" alt="OAuth2" />
+  <img src="https://img.shields.io/badge/RBAC-111827?style=flat-square&amp;color=10B981" alt="Role-Based Access Control" />
+  <img src="https://img.shields.io/badge/BCrypt-111827?style=flat-square&amp;color=10B981" alt="BCrypt" />
+  <img src="https://img.shields.io/badge/Rate_Limiting-111827?style=flat-square&amp;color=10B981" alt="Rate Limiting" />
+  <img src="https://img.shields.io/badge/Concurrency_Control-111827?style=flat-square&amp;color=10B981" alt="Concurrency Control" />
+</p>
 
 ---
 
@@ -86,6 +105,7 @@ Building practical cybersecurity knowledge through hands-on exercises and securi
 ## `$ education`
 
 **BSc Computer Science**
+
 University of Venda · Expected 2027
 
 ## `$ certifications`
@@ -95,6 +115,6 @@ University of Venda · Expected 2027
 
 ---
 
-\<p align="center">
-&#x20; \<i>Building systems. Understanding security. Improving through practice.\</i>
-\</p>
+<p align="center">
+  <i>Building systems. Understanding security. Improving through practice.</i>
+</p>
