@@ -1,90 +1,100 @@
-# Hi, I'm Survive Motupa 👋
+# Survive Motupa
 
-**Computer Science student at the University of Venda, focused on Security Engineering and Backend Development.**
+\<h1 align="center">Survive Motupa\</h1>
 
-I build backend and full-stack applications with security as part of the engineering process — thinking about access control, authentication, request abuse, data integrity and system behaviour under concurrent requests.
+\<h3 align="center">Aspiring Security Engineer · Backend Developer\</h3>
 
-I'm particularly interested in how software systems can be designed, built and secured to remain reliable under real-world conditions.
-
-[Portfolio](https://survivemotupa.vercel.app/) · [LinkedIn](https://linkedin.com/in/survive-motupa)
+\<p align="center">   \<a href="[https://survivemotupa.vercel.app/](https://survivemotupa.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=10B981](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge\&logo=vercel\&logoColor=10B981)" alt="Portfolio" />   \</a>   \<a href="[https://linkedin.com/in/survive-motupa](https://linkedin.com/in/survive-motupa)">     \<img src="[https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" alt="LinkedIn" />   \</a>   \<a href="mailto\:motupams\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-111827?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" alt="Email" />   \</a> \</p>
 
 ---
 
-## Featured Projects
+## `$ whoami`
 
-### [MineSafe](https://github.com/motupasm/mine-safe)
-**Underground Mining Safety Monitoring Platform** · React · Django REST Framework
+Computer Science student at the **University of Venda**, pursuing a career in Security Engineering with a strong foundation in Backend Development.
 
-- Developed a platform for monitoring underground gas readings, including methane and oxygen.
-- Implemented hazard detection and automated alerts based on configurable safety thresholds.
-- Integrated a 3D visualisation of underground mining environments.
+I build backend and full-stack applications with security as part of the engineering process — focusing on authentication, access control, request abuse prevention, data integrity and system behaviour under concurrent requests.
 
-### [Event Ticketing API](https://github.com/motupasm/ticketing-api)
-**Backend Engineering & Transaction Integrity** · Java 21 · Spring Boot · MySQL
+I'm interested in understanding how vulnerabilities arise, how systems can be secured, and how reliable software is engineered.
 
-- Implemented JWT authentication, role-based access control and booking ownership validation.
+## `$ projects --featured`
+
+### 🎟️ [Event Ticketing API](https://github.com/motupasm/ticketing-api)
+
+`Java 21` `Spring Boot` `Spring Security` `MySQL`
+
+- Implemented JWT authentication and role-based access control.
+- Enforced booking ownership and access validation.
 - Applied pessimistic database locking to prevent ticket overselling during concurrent bookings.
-- Built database migration workflows using Flyway.
 
-### [MyTextbooks](https://github.com/motupasm/my-textbooks)
-**Textbook Management API** · Django REST Framework · PostgreSQL
+### 📚 [MyTextbooks](https://github.com/motupasm/my-textbooks)
+
+`Python` `Django REST Framework` `PostgreSQL`
 
 - Implemented PIN-based student authentication with failed-attempt lockout protection.
 - Added per-IP request throttling to control excessive lookup requests.
-- Deployed the API with PostgreSQL and documented endpoints using Swagger/OpenAPI.
+- Deployed with PostgreSQL and documented API endpoints using Swagger/OpenAPI.
 
-### [BrightPath](https://github.com/motupasm/Aftercare-Management-System-Backend)
-**Creche and Aftercare Management System** · Django REST Framework · React
+### 🛡️ [MineSafe](https://github.com/motupasm/mine-safe)
 
+`React` `Django REST Framework` `PostgreSQL` `3D Visualisation`
+
+- Developed a mining safety monitoring platform for underground gas readings.
+- Implemented hazard detection and automated alerts for unsafe conditions.
+- Integrated 3D visualisation of underground mining environments.
+
+### 🌱 [BrightPath](https://github.com/motupasm/Aftercare-Management-System-Backend)
+
+`React` `Django REST Framework`
+
+- Developed a creche and aftercare management system.
 - Implemented JWT authentication and role-based access control.
-- Developed account approval workflows for controlled user access.
-- Integrated automated email notifications.
+- Built account approval workflows and automated email notifications.
 
 ---
 
-## Technical Skills
+## `$ tech --stack`
 
 **Languages**
 
-Python · Java · JavaScript · TypeScript · Bash
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,js,ts,bash](https://skillicons.dev/icons?i=python,java,js,ts,bash)" alt="Python, Java, JavaScript, TypeScript and Bash" />
+\</p>
 
-**Backend Development**
+**Backend & Frontend**
 
-Django · Django REST Framework · Spring Boot · Spring Security
+\<p>   \<img src="[https://skillicons.dev/icons?i=django,spring,react,html,css](https://skillicons.dev/icons?i=django,spring,react,html,css)" alt="Django, Spring, React, HTML and CSS" /> \</p>
 
-**Security**
+**Databases & Tools**
 
-JWT · OAuth2 · BCrypt · Role-Based Access Control (RBAC) · Request Throttling · Access Control
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,linux,maven,postman](https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,linux,maven,postman)" alt="PostgreSQL, MySQL, SQLite, Git, GitHub, Linux, Maven and Postman" />
+\</p>
 
-**Frontend Development**
+**Security Concepts**
 
-React · HTML · CSS
+\<p>   \<img src="[https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=10B981](https://img.shields.io/badge/JWT-111827?style=flat-square\&logo=jsonwebtokens\&logoColor=10B981)" alt="JWT" />   \<img src="[https://img.shields.io/badge/OAuth2-111827?style=flat-square&color=10B981](https://img.shields.io/badge/OAuth2-111827?style=flat-square\&color=10B981)" alt="OAuth2" />   \<img src="[https://img.shields.io/badge/RBAC-111827?style=flat-square&color=10B981](https://img.shields.io/badge/RBAC-111827?style=flat-square\&color=10B981)" alt="Role-Based Access Control" />   \<img src="[https://img.shields.io/badge/BCrypt-111827?style=flat-square&color=10B981](https://img.shields.io/badge/BCrypt-111827?style=flat-square\&color=10B981)" alt="BCrypt" />   \<img src="[https://img.shields.io/badge/Rate_Limiting-111827?style=flat-square&color=10B981](https://img.shields.io/badge/Rate_Limiting-111827?style=flat-square\&color=10B981)" alt="Rate Limiting" />   \<img src="[https://img.shields.io/badge/Concurrency_Control-111827?style=flat-square&color=10B981](https://img.shields.io/badge/Concurrency_Control-111827?style=flat-square\&color=10B981)" alt="Concurrency Control" /> \</p>
 
-**Databases**
+---
 
-PostgreSQL · MySQL · SQLite
+## `$ security --practice`
 
-**Tools & Platforms**
+Building practical cybersecurity knowledge through hands-on exercises and security challenges.
 
-Git · GitHub · Linux · Maven · Postman · Swagger/OpenAPI
+- [**OverTheWire: Bandit**](https://overthewire.org/wargames/bandit/) — Linux command-line operations, SSH, file permissions and filesystem navigation.
+- [**picoCTF**](https://picoctf.org/) — Practical cybersecurity challenges involving security fundamentals and problem-solving.
 
-## Security Practice
+## `$ education`
 
-Developing practical security fundamentals through hands-on exercises and challenges.
-
-- **[OverTheWire: Bandit](https://overthewire.org/wargames/bandit/)** — Linux command-line operations, SSH, file permissions and filesystem navigation.
-- **[picoCTF](https://picoctf.org/)** — Practical cybersecurity challenges involving security fundamentals and problem-solving.
-
-## Education
-
-**Bachelor of Science in Computer Science**  
+**BSc Computer Science**
 University of Venda · Expected 2027
 
-## Certifications
+## `$ certifications`
 
 - FNB Full Stack Development — FNB App Academy
 - Advanced Certificate in Computer Training
 
-## Current Focus
+---
 
-Strengthening my foundations in Security Engineering, application security and backend systems through practical development, security exercises and continuous learning.
+\<p align="center">
+&#x20; \<i>Building systems. Understanding security. Improving through practice.\</i>
+\</p>
